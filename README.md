@@ -1,4 +1,11 @@
+
+
+
+
 # AI Recruitment Assistant Dashboard for HR
+
+<img width="1366" height="768" alt="Screenshot (3196)" src="https://github.com/user-attachments/assets/a301f281-3f14-415b-9af9-c7eef24e576d" />
+
 
 A Streamlit web app that helps HR teams screen resumes automatically using
 Google Gemini (via LangChain). Upload a job description and one or more
